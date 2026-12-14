@@ -6,15 +6,9 @@
 //   error boundary  -> catch a render error and show a fallback
 //   key             -> throw away a component's state on purpose
 
-import {
-  Component,
-  createContext,
-  createPortal,
-  useContext,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import { Component, createContext, useContext, useEffect, useRef, useState } from "react";
+// createPortal lives in react-dom, not in react.
+import { createPortal } from "react-dom";
 
 // ---------------------------------------------------------------------------
 // 1. A portal container. The DOM node goes to document.body, the React tree
