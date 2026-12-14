@@ -7,6 +7,7 @@ import EventsAndForms from "./05-events-forms.jsx";
 import StateShape from "./06-state-shape.jsx";
 import Refs from "./07-refs.jsx";
 import Context from "./08-context.jsx";
+import Reducer from "./09-reducer.jsx";
 
 export const lessons = [
   { id: "01-jsx", title: "01 · JSX", Component: Jsx },
@@ -21,4 +22,5 @@ export const lessons = [
   { id: "06-state-shape", title: "06 · State shape", Component: StateShape },
   { id: "07-refs", title: "07 · Refs", Component: Refs },
   { id: "08-context", title: "08 · Context", Component: Context },
+  { id: "09-reducer", title: "09 · useReducer", Component: Reducer },
 ];
