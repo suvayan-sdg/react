@@ -21,7 +21,7 @@ Each topic is a git branch. Branches stack: `lesson/02` contains lesson 01 too.
 | `lesson/11-custom-hooks` | Writing reusable hooks, rules of hooks, hook composition |
 | `lesson/12-portals-boundaries` | `createPortal`, error boundaries, `key` to reset state |
 | `lesson/13-forms-actions` | React 19: `useActionState`, `<form action>`, `useOptimistic`, `useTransition` |
-| `lesson/14-mock-backend` | Mock backend layer: latency, errors, in-memory DB |
+| `lesson/14-mock-backend` | Mock backend: extend `src/api/mockApi.js` (CRUD, auth, pagination) |
 | `lesson/15-data-fetching` | Loading/error states, `AbortController`, race conditions, cache hook |
 | `lesson/16-suspense-lazy` | `lazy`, `Suspense`, `startTransition`, code splitting |
 | `lesson/17-structure` | File structure, component API design, accessibility checklist |
@@ -38,7 +38,6 @@ comments in the lesson file next to the browser output.
 
 ## Mock backend
 
-There is no server. From `lesson/14-mock-backend` on, `src/api/mockApi.js`
-holds an in-memory fake API: fake latency, fake users, fake errors. It
-returns promises exactly like `fetch` would, so later you can swap in a real
-URL.
+There is no server. `src/api/mockApi.js` holds an in-memory fake API: fake
+latency, fake users, fake errors, AbortSignal support. It returns promises
+exactly like `fetch` would, so later you can swap in a real URL.
