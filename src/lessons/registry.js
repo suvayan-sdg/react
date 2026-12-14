@@ -9,6 +9,7 @@ import Refs from "./07-refs.jsx";
 import Context from "./08-context.jsx";
 import Reducer from "./09-reducer.jsx";
 import Performance from "./10-performance.jsx";
+import CustomHooks from "./11-custom-hooks.jsx";
 
 export const lessons = [
   { id: "01-jsx", title: "01 · JSX", Component: Jsx },
@@ -25,4 +26,5 @@ export const lessons = [
   { id: "08-context", title: "08 · Context", Component: Context },
   { id: "09-reducer", title: "09 · useReducer", Component: Reducer },
   { id: "10-performance", title: "10 · Performance", Component: Performance },
+  { id: "11-custom-hooks", title: "11 · Custom hooks", Component: CustomHooks },
 ];
