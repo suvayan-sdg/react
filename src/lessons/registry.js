@@ -16,6 +16,7 @@ import MockBackend from "./14-mock-backend.jsx";
 import DataFetching from "./15-data-fetching.jsx";
 import SuspenseLazy from "./16-suspense-lazy.jsx";
 import StructureA11y from "./17-structure-a11y.jsx";
+import Testing from "./18-testing.jsx";
 
 export const lessons = [
   { id: "01-jsx", title: "01 · JSX", Component: Jsx },
@@ -43,4 +44,5 @@ export const lessons = [
   { id: "15-data-fetching", title: "15 · Data fetching", Component: DataFetching },
   { id: "16-suspense-lazy", title: "16 · Lazy & Suspense", Component: SuspenseLazy },
   { id: "17-structure-a11y", title: "17 · Structure & a11y", Component: StructureA11y },
+  { id: "18-testing", title: "18 · Testing", Component: Testing },
 ];

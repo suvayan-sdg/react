@@ -7,7 +7,8 @@ is mocked in later lessons.
 
 ```
 npm install
-npm run dev
+npm run dev     # the lessons in the browser
+npm test        # the lesson 18 test suite
 ```
 
 ## Branches

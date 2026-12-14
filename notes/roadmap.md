@@ -25,7 +25,7 @@ before it. `main` stays the blank starting point.
 | `lesson/15-data-fetching` | Query cache with dedupe, staleTime, invalidate | done |
 | `lesson/16-suspense-lazy` | `lazy`, `Suspense`, `startTransition`, preload, failing chunk | done |
 | `lesson/17-structure-a11y` | Component API design, a11y, folder structure, checklist | done |
-| `lesson/18-testing` | Testing library, `renderHook`, what to test | next |
+| `lesson/18-testing` | Vitest, Testing Library, `renderHook`, what to test | done |
 
 ## How a lesson branch looks
 
@@ -46,4 +46,15 @@ the same API written with `fetch`, for the swap later.
 
 - No CSS. Inline `style` only where a demo needs it.
 - Comments carry the explanation. Short labels in the output only.
-- Every demo must run. `npm run build` and `npx eslint src` must pass.
+- Every demo must run. `npm test`, `npm run build` and `npx eslint src` must pass.
+
+## Tests
+
+```
+npm test            # 21 tests: reducer, component, hook
+npm run test:watch
+```
+
+- `src/features/todos/todosReducer.test.js` — pure logic
+- `src/features/todos/TodoApp.test.jsx` — the screen, used like a user
+- `src/hooks/useToggle.test.jsx` — a hook with `renderHook`
