@@ -11,6 +11,8 @@ import Reducer from "./09-reducer.jsx";
 import Performance from "./10-performance.jsx";
 import CustomHooks from "./11-custom-hooks.jsx";
 import PortalsBoundaries from "./12-portals-boundaries.jsx";
+import FormsActions from "./13-forms-actions.jsx";
+import MockBackend from "./14-mock-backend.jsx";
 
 export const lessons = [
   { id: "01-jsx", title: "01 · JSX", Component: Jsx },
@@ -33,4 +35,6 @@ export const lessons = [
     title: "12 · Portals & boundaries",
     Component: PortalsBoundaries,
   },
+  { id: "13-forms-actions", title: "13 · Actions", Component: FormsActions },
+  { id: "14-mock-backend", title: "14 · Mock backend", Component: MockBackend },
 ];
