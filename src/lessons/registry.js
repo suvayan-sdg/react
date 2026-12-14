@@ -4,6 +4,7 @@ import ComponentsAndProps from "./02-components-props.jsx";
 import UseState from "./03-state.jsx";
 import Effects from "./04-effects.jsx";
 import EventsAndForms from "./05-events-forms.jsx";
+import StateShape from "./06-state-shape.jsx";
 
 export const lessons = [
   { id: "01-jsx", title: "01 · JSX", Component: Jsx },
@@ -15,4 +16,5 @@ export const lessons = [
   { id: "03-state", title: "03 · useState", Component: UseState },
   { id: "04-effects", title: "04 · useEffect", Component: Effects },
   { id: "05-events-forms", title: "05 · Events & forms", Component: EventsAndForms },
+  { id: "06-state-shape", title: "06 · State shape", Component: StateShape },
 ];
